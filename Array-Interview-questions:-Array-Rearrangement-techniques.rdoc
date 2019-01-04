@@ -1,5 +1,7 @@
 Summary of Array Re-Arrangement questions-
 
+***
+
 **# Following criteria may be applied towards the algorithm and output-**
 
 _## Desired Output and Implementation restrictions:_
@@ -15,3 +17,5 @@ _## Desired Output and Implementation restrictions:_
 
 
 **# 2- Negatives and Positives appears alternate:**
+
+
